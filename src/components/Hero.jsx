@@ -36,7 +36,7 @@ function Hero() {
               </a>
             </div>
           </div>
-          <div className="hidden lg:block">
+          <div className="flex flex-col items-center lg:items-start justify-center">
             <div className="relative w-64 h-64 mx-auto">
               <div className="absolute inset-0 bg-blue-accent/20 rounded-2xl blur-[100px]"></div>
               <div className="relative w-full h-full bg-gray-200 rounded-xl overflow-hidden border border-gray-300 flex items-center justify-center">
